@@ -4,6 +4,13 @@ import Card from '../ui/Card'
 import SectionTitle from '../ui/SectionTitle'
 
 function ServicesSection() {
+  const fallbackServiceImage = '/images/service-fallback.svg'
+
+  const handleServiceImageError = (event) => {
+    if (event.currentTarget.src.endsWith(fallbackServiceImage)) return
+    event.currentTarget.src = fallbackServiceImage
+  }
+
   return (
     <section id="servicios" className="section-space">
       <div className="container-app space-y-10">
@@ -20,6 +27,7 @@ function ServicesSection() {
                 alt={service.name}
                 className="h-48 w-full object-cover"
                 loading="lazy"
+                onError={handleServiceImageError}
               />
               <div className="p-6">
                 <h3 className="text-xl font-bold text-secondary">{service.name}</h3>

@@ -31,4 +31,69 @@
   .surface-glass {
     @apply border border-white/60 bg-white/80 backdrop-blur-sm;
   }
+
+  .whatsapp-float {
+    animation: whatsapp-float 2.8s ease-in-out infinite;
+  }
+
+  .whatsapp-float-ring {
+    animation: whatsapp-ring 2.8s ease-out infinite;
+  }
+
+  .testimonials-marquee {
+    @apply overflow-hidden;
+  }
+
+  .testimonials-track {
+    @apply flex w-max gap-5;
+    animation: testimonials-scroll 32s linear infinite;
+    will-change: transform;
+  }
+
+  .testimonials-marquee:hover .testimonials-track {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes whatsapp-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes whatsapp-ring {
+  0% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  70%,
+  100% {
+    opacity: 0;
+    transform: scale(1.6);
+  }
+}
+
+@keyframes testimonials-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float,
+  .whatsapp-float-ring,
+  .testimonials-track {
+    animation: none;
+  }
+
+  .testimonials-marquee {
+    overflow-x: auto;
+  }
 }

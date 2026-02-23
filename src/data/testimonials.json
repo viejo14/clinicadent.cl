@@ -1,17 +1,47 @@
 [
   {
     "id": "testimonio-1",
-    "name": "María González",
-    "text": "Excelente atención. El equipo explica cada paso y el agendamiento fue súper rápido."
+    "name": "Maria Gonzalez",
+    "text": "Excelente atencion y cero dolor durante mi limpieza. El equipo fue muy claro y amable."
   },
   {
     "id": "testimonio-2",
     "name": "Javier Soto",
-    "text": "Me hice una limpieza y blanqueamiento, el resultado fue justo lo que buscaba."
+    "text": "Me hice blanqueamiento y quede feliz con el resultado. Todo fue puntual y profesional."
   },
   {
     "id": "testimonio-3",
-    "name": "Valentina Muñoz",
-    "text": "Instalaciones impecables y profesionales muy cercanos. Lo recomiendo totalmente."
+    "name": "Valentina Munoz",
+    "text": "Clinica ordenada, moderna y muy limpia. Se nota el cuidado en cada detalle."
+  },
+  {
+    "id": "testimonio-4",
+    "name": "Camila Araya",
+    "text": "Fui por urgencia dental y me atendieron rapido. Muy buena experiencia de principio a fin."
+  },
+  {
+    "id": "testimonio-5",
+    "name": "Tomas Reyes",
+    "text": "La ortodoncia va excelente. Siempre explican el avance y los controles son super ordenados."
+  },
+  {
+    "id": "testimonio-6",
+    "name": "Paula Contreras",
+    "text": "Agendar fue facil y la doctora fue muy cercana. Recomiendo Clinicadent totalmente."
+  },
+  {
+    "id": "testimonio-7",
+    "name": "Nicolas Rojas",
+    "text": "Me resolvieron un tratamiento complejo con mucha paciencia. Equipo muy serio y confiable."
+  },
+  {
+    "id": "testimonio-8",
+    "name": "Fernanda Diaz",
+    "text": "Mi hija se sintio comoda desde la primera visita. El trato fue humano y profesional."
+  },
+  {
+    "id": "testimonio-9",
+    "name": "Sebastian Paredes",
+    "text": "Excelente relacion precio-calidad. Volvi para controles y siempre mantienen el mismo nivel."
   }
 ]

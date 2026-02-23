@@ -7,11 +7,10 @@ function Navbar() {
   const [open, setOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-40 border-b border-slate-200 bg-gray-100 backdrop-blur-sm">
       <div className="container-app flex h-20 items-center justify-between">
-        <Link to="/" className="flex items-center gap-3 text-xl font-black tracking-tight text-secondary">
-          <img src={CLINIC_INFO.logo} alt="Logo Clinicadent" className="h-10 w-10 rounded-xl" />
-          <span>{CLINIC_INFO.name}</span>
+        <Link to="/" className="flex items-center">
+          <img src={CLINIC_INFO.logo} alt="Logo Clinicadent" className="h-10 w-auto object-contain" />
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex">
@@ -25,9 +24,7 @@ function Navbar() {
             </a>
           ))}
           <a
-            href={CLINIC_INFO.bookingUrl}
-            target="_blank"
-            rel="noreferrer"
+            href={CLINIC_INFO.bookingPath}
             className={buttonClasses('primary')}
           >
             Reservar hora
@@ -57,9 +54,7 @@ function Navbar() {
               </a>
             ))}
             <a
-              href={CLINIC_INFO.bookingUrl}
-              target="_blank"
-              rel="noreferrer"
+              href={CLINIC_INFO.bookingPath}
               onClick={() => setOpen(false)}
               className={buttonClasses('primary')}
             >

@@ -5,11 +5,11 @@ export const SERVICE_IMAGES = {
   limpieza:
     'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80',
   blanqueamiento:
-    'https://images.unsplash.com/photo-1609840112855-9a99f164d4f2?auto=format&fit=crop&w=1200&q=80',
+    'https://images.pexels.com/photos/6528858/pexels-photo-6528858.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop',
   ortodoncia:
-    'https://images.unsplash.com/photo-1598257006626-5ca34f25a1b9?auto=format&fit=crop&w=1200&q=80',
+    'https://images.pexels.com/photos/3881319/pexels-photo-3881319.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop',
   implantologia:
-    'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80',
+    'https://images.pexels.com/photos/4687907/pexels-photo-4687907.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop',
 }
 
 export const DOCTOR_IMAGES = {
@@ -25,6 +25,12 @@ export const TESTIMONIAL_IMAGES = {
   'testimonio-1': 'https://i.pravatar.cc/160?img=5',
   'testimonio-2': 'https://i.pravatar.cc/160?img=15',
   'testimonio-3': 'https://i.pravatar.cc/160?img=32',
+  'testimonio-4': 'https://i.pravatar.cc/160?img=48',
+  'testimonio-5': 'https://i.pravatar.cc/160?img=57',
+  'testimonio-6': 'https://i.pravatar.cc/160?img=26',
+  'testimonio-7': 'https://i.pravatar.cc/160?img=12',
+  'testimonio-8': 'https://i.pravatar.cc/160?img=36',
+  'testimonio-9': 'https://i.pravatar.cc/160?img=41',
 }
 
 export const CONTACT_IMAGE =

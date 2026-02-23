@@ -3,18 +3,21 @@
     "id": "dra-rios",
     "name": "Dra. Camila Ríos",
     "specialty": "Ortodoncia y estética dental",
-    "experience": "11 años de experiencia"
+    "experience": "11 años de experiencia",
+    "bookingUrl": "https://calendly.com/franciscocampos0754/evaluacion-odontologica-dra-camila-rios"
   },
   {
     "id": "dr-valdes",
     "name": "Dr. Tomás Valdés",
     "specialty": "Implantología oral",
-    "experience": "14 años de experiencia"
+    "experience": "14 años de experiencia",
+    "bookingUrl": "https://calendly.com/franciscocampos0754/evaluacion-odontologica-dr-tomas-valdes"
   },
   {
     "id": "dra-alarcon",
     "name": "Dra. Sofía Alarcón",
     "specialty": "Odontología general y preventiva",
-    "experience": "9 años de experiencia"
+    "experience": "9 años de experiencia",
+    "bookingUrl": "https://calendly.com/franciscocampos0754/evaluacion-odontologica-dra-sofia-alarcon"
   }
 ]

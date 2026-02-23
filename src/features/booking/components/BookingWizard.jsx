@@ -5,9 +5,11 @@ import services from '../../../data/services.json'
 import { CLINIC_INFO } from '../../../lib/constants'
 import { buildMailtoUrl } from '../../../lib/mailto'
 import { buildWhatsAppUrl } from '../../../lib/whatsapp'
+import { useRedirectNotice } from '../../../hooks/useRedirectNotice'
 import Button from '../../../components/ui/Button'
 import Card from '../../../components/ui/Card'
 import Input from '../../../components/ui/Input'
+import RedirectNoticeModal from '../../../components/ui/RedirectNoticeModal'
 import { buttonClasses } from '../../../components/ui/buttonClasses'
 import { BOOKING_STEPS } from '../booking.schema'
 import { useBookingForm } from '../hooks/useBookingForm'
@@ -18,6 +20,15 @@ import StepIndicator from './StepIndicator'
 const today = new Date().toISOString().split('T')[0]
 
 function BookingWizard() {
+  const {
+    isNoticeOpen,
+    destinationLabel,
+    requestRedirect,
+    cancelRedirect,
+    confirmRedirect,
+    syrtixWebsite,
+    syrtixPhoneDisplay,
+  } = useRedirectNotice()
   const { formData, errors, step, isLastStep, isSubmitted, updateField, previousStep, nextStep } =
     useBookingForm()
 
@@ -44,9 +55,27 @@ function BookingWizard() {
     body: bookingMessage,
   })
 
+  function onWhatsAppSubmit(event) {
+    event.preventDefault()
+    requestRedirect({
+      url: whatsappUrl,
+      target: '_blank',
+      destinationLabel: 'WhatsApp',
+    })
+  }
+
+  function onEmailSubmit(event) {
+    event.preventDefault()
+    requestRedirect({
+      url: emailUrl,
+      destinationLabel: 'tu cliente de correo',
+    })
+  }
+
   return (
-    <Card className="space-y-6">
-      <StepIndicator currentStep={step} />
+    <>
+      <Card className="space-y-6">
+        <StepIndicator currentStep={step} />
 
       {!isSubmitted && (
         <>
@@ -191,16 +220,25 @@ function BookingWizard() {
             </p>
           </div>
           <div className="flex flex-wrap gap-3">
-            <a href={whatsappUrl} target="_blank" rel="noreferrer" className={buttonClasses('primary')}>
+            <a href={whatsappUrl} onClick={onWhatsAppSubmit} className={buttonClasses('primary')}>
               Enviar por WhatsApp
             </a>
-            <a href={emailUrl} className={buttonClasses('secondary')}>
+            <a href={emailUrl} onClick={onEmailSubmit} className={buttonClasses('secondary')}>
               Enviar por email
             </a>
           </div>
         </div>
       )}
-    </Card>
+      </Card>
+      <RedirectNoticeModal
+        open={isNoticeOpen}
+        destinationLabel={destinationLabel}
+        syrtixWebsite={syrtixWebsite}
+        syrtixPhoneDisplay={syrtixPhoneDisplay}
+        onCancel={cancelRedirect}
+        onConfirm={confirmRedirect}
+      />
+    </>
   )
 }
 
