@@ -1,0 +1,22 @@
+[
+  {
+    "id": "faq-1",
+    "question": "¿Cuánto dura una primera evaluación?",
+    "answer": "La evaluación inicial dura entre 30 y 45 minutos según el tratamiento."
+  },
+  {
+    "id": "faq-2",
+    "question": "¿Atienden urgencias dentales?",
+    "answer": "Sí, contamos con bloques diarios para urgencias. Escríbenos por WhatsApp para prioridad."
+  },
+  {
+    "id": "faq-3",
+    "question": "¿Puedo reagendar mi cita?",
+    "answer": "Claro. Puedes reagendar con al menos 24 horas de anticipación por WhatsApp o teléfono."
+  },
+  {
+    "id": "faq-4",
+    "question": "¿Trabajan con convenios y seguros?",
+    "answer": "Sí, tenemos convenios activos y aceptamos distintos medios de pago."
+  }
+]

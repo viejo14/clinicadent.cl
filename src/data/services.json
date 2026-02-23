@@ -1,0 +1,30 @@
+[
+  {
+    "id": "limpieza",
+    "name": "Limpieza dental",
+    "description": "Profilaxis completa para prevenir caries y enfermedades periodontales.",
+    "duration": "45 min",
+    "priceFrom": "$39.990"
+  },
+  {
+    "id": "blanqueamiento",
+    "name": "Blanqueamiento dental",
+    "description": "Tratamiento estético para recuperar brillo y uniformidad en tu sonrisa.",
+    "duration": "60 min",
+    "priceFrom": "$89.990"
+  },
+  {
+    "id": "ortodoncia",
+    "name": "Ortodoncia",
+    "description": "Diagnóstico y planificación personalizada con alternativas tradicionales o invisibles.",
+    "duration": "30 min evaluación",
+    "priceFrom": "$49.990"
+  },
+  {
+    "id": "implantologia",
+    "name": "Implantología",
+    "description": "Reposición de piezas dentales con técnicas seguras y planificación digital.",
+    "duration": "45 min evaluación",
+    "priceFrom": "$59.990"
+  }
+]
